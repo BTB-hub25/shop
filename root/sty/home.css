@@ -1,0 +1,42 @@
+*{
+    margin:0;
+    padding:0;
+}
+header{
+    display: grid;
+    border: solid black;
+}
+nav{
+    display: flex;
+    margin: 1%;
+    border:solid thin black;
+    border-style: dotted;
+    justify-content: space-between;
+}
+.h_div_1{
+    display: flex;
+    justify-content: space-between;
+}
+.h_div_1 p{
+    margin:1ex;
+    position: relative;
+    text-indent: -80vw;
+}
+.sec_2{
+    display:flex;
+    margin:1%;
+    padding: 1%;
+    border: solid black;
+    justify-content: space-around;
+}
+.sec_3{
+    border: solid black;
+}
+address{
+    margin:3%;
+    display: flex;
+    justify-content: space-between;
+}
+.rights{
+    text-align: center;
+}
